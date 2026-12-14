@@ -376,6 +376,65 @@ input{font-family:inherit}
 .empty-state{text-align:center;color:var(--muted);padding:34px 16px;line-height:1.6}
 .price-note{color:var(--faint);font-size:.86rem;margin-top:20px;line-height:1.55}
 
+/* ---------- Paperclip formats ---------- */
+.pill-btn.green .count{background:var(--green)}
+.pill-btn.green:hover{border-color:var(--green);box-shadow:0 0 22px rgba(74,222,128,.28)}
+.sug-badge.paperclip{color:var(--green);border-color:rgba(74,222,128,.5)}
+.clip-feature{border-color:rgba(74,222,128,.5);background:rgba(74,222,128,.08)}
+.clip-feature:hover{border-color:var(--green);background:rgba(74,222,128,.12)}
+.clip-badge{flex:0 0 auto;font-family:var(--mono);font-size:.72rem;font-weight:600;letter-spacing:.06em;
+  padding:4px 10px;border-radius:999px;border:1px solid rgba(74,222,128,.5);color:var(--green);white-space:nowrap}
+.clip-codes{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.clip-code-chip{display:inline-flex;align-items:center;gap:7px;padding:8px 15px;border-radius:999px;
+  border:1px solid rgba(255,179,64,.45);background:rgba(255,179,64,.08);font-family:var(--mono);
+  font-weight:600;color:var(--amber);min-height:2.6rem}
+button.clip-code-chip:hover{border-color:var(--amber);box-shadow:0 0 16px rgba(255,179,64,.3)}
+.clip-code-chip.abbr-chip{border-color:rgba(63,227,255,.45);background:rgba(63,227,255,.07);color:var(--cyan);
+  font-family:var(--font);font-weight:600}
+.clip-intro{color:#cfdef2;line-height:1.6;margin:0 0 16px;overflow-wrap:anywhere}
+.clip-paper{background:linear-gradient(180deg,#fbfcfd,#eef1f4);color:#141b26;border-radius:14px;
+  padding:20px 22px 18px;box-shadow:0 16px 40px rgba(0,0,0,.45),inset 0 0 0 1px rgba(16,22,31,.08);
+  font-family:var(--mono);font-size:.94rem;line-height:1.75;overflow-wrap:anywhere;user-select:text;
+  -webkit-user-select:text}
+.clip-paper .clip-line{white-space:pre-wrap}
+.clip-paper .clip-line.blank{height:.85em}
+.clip-paper b{font-weight:600}
+.clip-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:12px 0 4px}
+.clip-copy-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:999px;min-height:3rem;
+  background:rgba(74,222,128,.14);border:1px solid rgba(74,222,128,.55);color:#a7f3c5;
+  font-family:var(--display);font-weight:700;letter-spacing:.04em}
+.clip-copy-btn:hover{box-shadow:0 0 22px rgba(74,222,128,.32)}
+.clip-copy-note{color:var(--faint);font-size:.86rem}
+.clip-notes{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.clip-notes li{background:rgba(125,184,255,.06);border:1px solid rgba(125,184,255,.12);
+  border-radius:12px;padding:12px 16px;line-height:1.58;overflow-wrap:anywhere}
+.clip-notes li b{color:var(--cyan)}
+.clip-key{display:flex;flex-direction:column;gap:8px}
+.clip-key-row{display:flex;gap:13px;align-items:flex-start;background:rgba(255,255,255,.03);
+  border:1px solid rgba(125,184,255,.13);border-radius:12px;padding:11px 15px;line-height:1.55}
+.clip-key-row .k-letter{flex:0 0 auto;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;
+  justify-content:center;font-family:var(--mono);font-weight:600;font-size:.85rem;color:var(--green);
+  border:1px solid rgba(74,222,128,.5);background:rgba(74,222,128,.1);margin-top:1px}
+.pkg-rows{display:flex;flex-direction:column;gap:10px}
+.pkg-row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1.15fr);gap:12px;align-items:center;
+  background:rgba(255,255,255,.03);border:1px solid rgba(125,184,255,.15);border-radius:14px;padding:15px 17px}
+.pkg-from{font-family:var(--mono);font-weight:600;line-height:1.45;overflow-wrap:anywhere}
+.pkg-from small{display:block;font-family:var(--font);font-weight:400;color:var(--muted);font-size:.85rem;margin-top:2px}
+.pkg-arrow{color:var(--green);font-size:1.3rem}
+.pkg-to{display:flex;flex-direction:column;gap:7px;align-items:flex-start}
+.labor-chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;min-height:2.6rem;
+  border:1px solid rgba(255,179,64,.45);background:rgba(255,179,64,.08);text-align:left}
+.labor-chip .lc-code{font-family:var(--mono);font-weight:600;color:var(--amber)}
+.labor-chip .lc-name{font-weight:600;letter-spacing:.03em}
+button.labor-chip:hover{border-color:var(--amber);box-shadow:0 0 16px rgba(255,179,64,.3)}
+.labor-chip.plain{border-color:rgba(63,227,255,.45);background:rgba(63,227,255,.07)}
+.labor-chip.plain .lc-name{color:var(--cyan);font-family:var(--mono)}
+@media (max-width:560px){
+  .pkg-row{grid-template-columns:1fr;gap:9px}
+  .pkg-arrow{transform:rotate(90deg);justify-self:start;margin-left:6px}
+  .clip-paper{padding:16px 15px 14px;font-size:.88rem}
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width:1020px){
   .sec-grid{grid-template-columns:240px minmax(0,1fr) 210px;gap:16px}
@@ -483,6 +542,10 @@ input{font-family:inherit}
         <button id="allCodesBtn" class="pill-btn amber" type="button">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg>
           Common Codes <span class="count" id="allCodesCount"></span>
+        </button>
+        <button id="paperclipsBtn" class="pill-btn green" type="button">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
+          Paperclip Formats <span class="count" id="paperclipsCount"></span>
         </button>
         <button id="glossaryBtn" class="pill-btn" type="button">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4a2 2 0 0 0-2-2H6.5A2.5 2.5 0 0 0 4 4.5v15Z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>
@@ -1236,7 +1299,7 @@ function buildScenarios(sec){
 }
 
 /* ---------------- Modal system ---------------- */
-var modalState = { codesQuery:"", glossaryQuery:"", protoFilter:"all" };
+var modalState = { codesQuery:"", glossaryQuery:"", clipsQuery:"", protoFilter:"all" };
 var checkedSteps = {}; /* key -> {index:true} in-memory only */
 
 function openModal(opts){
@@ -1457,6 +1520,646 @@ function showGlossaryTerm(term){
     onMount:mountCodeDetail
   });
 }
+/* ---- Paperclip formats + package labor cheat sheet ---- */
+var PAPERCLIP_GROUPS = [
+  "Standard / Electrical+",
+  "Chicago (Electrical+)",
+  "Venue & Special Crews",
+  "Inlines, Comp Power & Plumbing",
+  "Equipment",
+  "Pending, Rates & Work Tickets"
+];
+var CONTACT_LINES = ["Show site Contact: JOHN SMITH 702.515.8691", "Booth size: 40 X 40 ISLAND"];
+function clipLines(head, tail){ return head.concat(tail || CONTACT_LINES); }
+
+var PAPERCLIPS = [
+{ id:"floor-work", group:0, title:"Floor Work", codes:["705060","725060"], badge:"705060",
+  sub:"OKTP / DNP — floor plan story, power list, order dates, rates",
+  intro:"BOB should only be notated on Electrical+ shows. Example below: discount deadline (DDD) 11/9.",
+  clips:[{label:"Type it in the clip like this", lines:clipLines([
+    "FLOOR WORK - GES GENERATED / OKTP / DNP",
+    "Okay to Proceed",
+    "Date floor plan was received: 11/1 NO ORIENTATION/MDL, revd 11/7 W/ ORIENTATION, revd 11/9 W/MDL",
+    "List power ordered below:",
+    "6-5",
+    "2-10 <1@24HR, 1@BOB>",
+    "4-20 <2@24HR, 1@BOB>",
+    "**Order Received Date** 11/1 PENDING MDL",
+    "**Order Complete Date** 11/9",
+    "DISC APERALTA <REG 2-20@24HR>"
+  ])}],
+  key:[
+    ["A","Order Received Date / labor received date — when the order is received"],
+    ["B","Labor Log abbreviation for labor type — NOT included on the labor ticket"],
+    ["C","Date & story of floor plan received"],
+    ["D","Notate 24hr power; outlets should only be notated for Electrical+"],
+    ["E","Date labor order received, with the last pending reason"],
+    ["F","Rates for labor & additional rates included in the order"]
+  ],
+  notes:["<b>Islands (Standard & Electrical+):</b> labor received date will ALWAYS match the outlet(s) received date."] },
+
+{ id:"booth-work", group:0, title:"Booth Work — Islands", codes:["705061"], badge:"BW",
+  sub:"Notate ALL power — lights, monitors, hook up, balance power",
+  intro:"Notate ALL power. All work can be completed on a STANDARD SHOW BW labor. Labor type abbreviation: BW.",
+  clips:[{label:"Type it in the clip like this", lines:clipLines([
+    "BOOTH WORK",
+    "List power ordered below:",
+    "1-5",
+    "2-10",
+    "1-30 208V/3P",
+    "Special Instructions: Install 2 65\" monitors, Hook up 208V, Balance Power",
+    "**Order Received Date** 11/9",
+    "**Order Complete Date** 11/9",
+    "DISC APERALTA"
+  ])}],
+  notes:["Booth Work is billable labor — it is not included in any package."] },
+
+{ id:"hook-up", group:0, title:"Hook Up", codes:["725061"], badge:"HU",
+  sub:"High voltage power ONLY — Electrical+ shows",
+  intro:"ONLY notate high voltage power. ONLY Hook-Up can be completed in an Electrical+ show. Labor type abbreviation: HU.",
+  clips:[{label:"Type it in the clip like this", lines:clipLines([
+    "HOOK UP",
+    "List power ordered below:",
+    "1-30 208V/3P",
+    "Special Instructions: Hook up 208V (ONLY)",
+    "**Order Received Date** 11/9",
+    "**Order Complete Date** 11/9",
+    "DISC APERALTA"
+  ])}],
+  notes:["A separate BW will be required for lights, monitors, and/or balance power."] },
+
+{ id:"chicago-floor-work", group:1, title:"Chicago Floor Work", codes:["725060"], badge:"725060",
+  sub:"Ground power only — no supervision fee in Chicago",
+  intro:"No supervision fee in Chicago. Floor power: only notate ground power. Overhead: only notate overhead power.",
+  clips:[{label:"Type it in the clip like this", lines:clipLines([
+    "FLOOR WORK (OKTP / DNP)",
+    "Ok To Proceed",
+    "Date floor plan was received: 11/9, revd 11/10",
+    "List power ordered below:",
+    "1-5",
+    "2-10",
+    "1-30 208V/3P",
+    "**Order Received Date** 11/9",
+    "**Order Complete Date** 11/9",
+    "DISC APERALTA <1-10 REG>"
+  ])}],
+  notes:[] },
+
+{ id:"chicago-hook-up", group:1, title:"Chicago Hook Up", codes:["725061"], badge:"HU",
+  sub:"High voltage / MDL connection only",
+  intro:"No supervision fee in Chicago. Labor type abbreviation: HU.",
+  clips:[{label:"Type it in the clip like this", lines:clipLines([
+    "HOOK UP",
+    "List power ordered below:",
+    "1-30 208V/3P",
+    "Special Instructions: Hook up 208V / MDL Connection (ONLY)",
+    "**Order Received Date** 11/9",
+    "**Order Complete Date** 11/9",
+    "DISC APERALTA"
+  ])}],
+  notes:[] },
+
+{ id:"chicago-floor-overhead", group:1, title:"Chicago Floor Work — Overhead", codes:["725060"], badge:"OH",
+  sub:"Overhead power only",
+  intro:"Overhead: only notate overhead power. Labor type abbreviation: OH.",
+  clips:[{label:"Type it in the clip like this", lines:clipLines([
+    "FLOOR WORK – OVERHEAD",
+    "Date floor plan was received: 11/9",
+    "List power ordered below:",
+    "3-15 OH",
+    "1-100 208V/3P OH",
+    "**Order Received Date** 11/9",
+    "**Order Complete Date** 11/9",
+    "DISC APERALTA"
+  ])}],
+  notes:[] },
+
+{ id:"chicago-hookup-overhead", group:1, title:"Chicago Hook Up — Overhead", codes:["725061"], badge:"OH-HU",
+  sub:"Overhead high voltage hook up",
+  intro:"Labor type abbreviation: OH-HU.",
+  clips:[{label:"Type it in the clip like this", lines:clipLines([
+    "HOOK UP – OVERHEAD",
+    "List power ordered below:",
+    "1-100 208V/3P OH",
+    "Special Instructions: Hook up 208V",
+    "**Order Received Date** 11/9",
+    "**Order Complete Date** 11/9",
+    "DISC APERALTA"
+  ])}],
+  notes:[] },
+
+{ id:"mdl-connection", group:1, title:"MDL Connection — Chicago ONLY", codes:["705068"], badge:"MDL",
+  sub:"705068 at $0.00 — when FW has no BW or HU ticket",
+  intro:"An MDL ticket will be created for FW orders that do not have a BW or HU (E+) ticket. Use item code 705068 — New Price: $0.00. This is similar to BW tickets (balance power).",
+  clips:[{label:"Type it in the clip like this", lines:[
+    "MDL LABOR CONNECTION",
+    "List power ordered below:",
+    "3-20",
+    "3-10",
+    "3-5",
+    "Special Instructions?",
+    "**Order Received Date** 11/8 Pending Date/Time",
+    "**Order Complete Date** 11/9",
+    "DISC APERALTA",
+    "Show site Contact: JOHN SMITH 702.515.8691",
+    "Booth Size: 40 X 40 ISLAND"
+  ]}],
+  notes:[
+    "Need date & time for connection of the MDL — it should not be the same as the FW ticket.",
+    "Pending Date & Time does not change rates.",
+    "<b>Updating logs:</b> Labor Log — Category: MDL. EOL — in BW column: MDL.",
+    "Salesforce template for correspondence is saved in Teams."
+  ] },
+
+{ id:"san-diego-sign", group:2, title:"San Diego — Power for Hanging Sign", codes:["705061"], badge:"BW",
+  sub:"Booth Work, GES generated",
+  intro:"",
+  clips:[{label:"Type it in the clip like this", lines:clipLines([
+    "BOOTH WORK – GES GENERATED",
+    "List power ordered below:",
+    "1-20",
+    "Special Instruction: INSTALL POWER FOR HANGING SIGN",
+    "**Order Received Date** 11/6",
+    "**Order Complete Date** 11/6",
+    "DISC APERALTA"
+  ])}],
+  notes:[] },
+
+{ id:"moscone-overhead", group:2, title:"Moscone / SCCC / SJCC — Overhead Power", codes:["705302","705300"], badge:"OH",
+  sub:"Condor / High Lift — truss, lights, hanging sign power",
+  intro:"Condor (705302) / High Lift (705300) — DFF 705060. Install power to raise truss; install power for lights; install power for hanging sign. (Equipment Type)",
+  clips:[{label:"Type it in the clip like this", lines:clipLines([
+    "List power ordered below:",
+    "1-200 208V/3P",
+    "1-60 208V/3P",
+    "Special Instruction: INSTALL POWER FOR TRUSS / LIGHTS / HS",
+    "**Order Received Date** 11/6",
+    "**Order Complete Date** 11/6",
+    "DISC APERALTA"
+  ])}],
+  notes:[] },
+
+{ id:"composite-crews", group:2, title:"Composite Crews / OH Power Install", codes:["705061","705300"], badge:"BW",
+  sub:"Video wall, programmable & static lights — IBEW / local",
+  intro:"Booth Work (705061) / High Lift (705300). Video Wall: Programmable / Theatrical. Static: all IBEW (Electrical) work. LOCAL — Moscone: IATSE. Anaheim: LOCAL 831. Examples: BOOTH WORK – COMPOSITE CREW IBEW / IATSE; BOOTH WORK – COMPOSITE CREW IBEW / LOCAL 831.",
+  clips:[
+    {label:"Video wall", lines:clipLines([
+      "BOOTH WORK – COMPOSITE CREW IBEW / (*LOCAL*)",
+      "List power ordered below:",
+      "1-5",
+      "3-20",
+      "1-30 208V/3P",
+      "Special Instructions: WIRE VIDEO WALL",
+      "**Order Received Date** 11/6",
+      "**Order Complete Date** 11/6",
+      "DISC APERALTA"
+    ])},
+    {label:"Programmable lights on truss", lines:clipLines([
+      "BOOTH WORK – COMPOSITE CREW IBEW / (*LOCAL*)",
+      "List power ordered below:",
+      "1-5",
+      "3-20",
+      "1-30 208V/3P",
+      "Special Instructions: INSTALL PROGRAMMABLE LIGHTS ON TRUSS",
+      "**Order Received Date** 11/6",
+      "**Order Complete Date** 11/6",
+      "DISC APERALTA"
+    ])},
+    {label:"Static lights on truss", lines:clipLines([
+      "BOOTH WORK – IBEW",
+      "List power ordered below:",
+      "1-5",
+      "3-20",
+      "1-30 208V/3P",
+      "Special Instructions: INSTALL STATIC LIGHTS ON TRUSS",
+      "**Order Received Date** 11/6",
+      "**Order Complete Date** 11/6",
+      "DISC APERALTA"
+    ])}
+  ],
+  notes:[
+    "Ask: what type of lights are being installed; question 3-20 in (1) location; question what the 208V or higher is being used for.",
+    "Email hangingsignandrigging@ges.com with floor plan and information / type of work being done."
+  ] },
+
+{ id:"inline-peninsula", group:3, title:"Labor Orders — Inlines & Peninsulas", codes:["705060"], badge:"FW",
+  sub:"Floor plan received after reaching out — keep DISC rates",
+  intro:"After reaching out: if floor plan is received, update Paperclip. DO NOT CHANGE RATES TO REGULAR — notate why DISC rates apply.",
+  clips:[{label:"Type it in the clip like this", lines:[
+    "FLOOR WORK",
+    "Do Not Proceed",
+    "Date floor plan was received: 11/12",
+    "List power ordered below:",
+    "3-5",
+    "1-10",
+    "**Order Received Date** 11/8",
+    "**Order Complete Date** 11/8",
+    "DISC <DNP> APERALTA",
+    "Show site Contact: JOHN SMITH 702.515.8691",
+    "Booth size: 10 X 30 INLINE"
+  ]}],
+  notes:[] },
+
+{ id:"comp-power", group:3, title:"Floor Work with Comp Power", codes:["705060"], badge:"COMP",
+  sub:"Notate in < > the comp power being utilized",
+  intro:"Notate in \"< >\" the power being utilized. Examples by booth size:",
+  clips:[
+    {label:"800 sq ft — 8-5 COMP, converted 6-5 to 1-20 & 1-10", lines:[
+      "FLOOR WORK",
+      "Do Not Proceed",
+      "Date floor plan was received: 11/6",
+      "List power ordered below:",
+      "8-5 COMP <1-20, 1-10>",
+      "4-EOS",
+      "**Order Received Date** 11/6",
+      "**Order Complete Date** 11/6",
+      "DISC APERALTA",
+      "Booth size: 20 X 40 ISLAND"
+    ]},
+    {label:"1000 sq ft — 10-5 COMP, converted 8-5 to 1-20 & 2-10, additional power ordered", lines:[
+      "List power ordered below:",
+      "10-5 COMP <1-20, 2-10, 2-5>",
+      "4-5",
+      "2-10",
+      "4-EOS",
+      "Booth size: 50 X 50 ISLAND"
+    ]},
+    {label:"400 sq ft — not utilizing comp, only distributing additional power", lines:[
+      "List power ordered below:",
+      "4-5 COMP <MDL or BOB>",
+      "4-EOS",
+      "Booth size: 20 X 20 ISLAND"
+    ]},
+    {label:"Comp with 24hr power requested", lines:[
+      "List power ordered below:",
+      "10-5 COMP <5, 1-20@24HR>",
+      "DISC APERALTA <1-20@24HR 50% DISC>",
+      "Booth size: 20 X 50 ISLAND"
+    ]},
+    {label:"14-5 COMP — floor plan shows ONLY 6-20", lines:[
+      "List power ordered below:",
+      "14-5 COMP <3-20, 1-10>",
+      "Booth size: 20 X 70 ISLAND"
+    ]}
+  ],
+  notes:["400 sq ft example: Islands — <MDL>. Inline/Peninsula — <BOB>. Requesting 24hr power."] },
+
+{ id:"plumbing-labor", group:3, title:"Plumbing Labor — Air / Water / Gas", codes:["705011"], badge:"PLU",
+  sub:"List all outlets with connection and/or CFMs — floor plan required",
+  intro:"List all outlets with connection and/or CFMs. Requires floor plan. Islands: regardless of location. Inline/Peninsula: unless stated BOB. Labor type abbreviation: PLU.",
+  clips:[{label:"Type it in the clip like this", lines:clipLines([
+    "PLUMBING LABOR – INSTALLATION & DISMANTLE",
+    "Date floor plan was received: 11/8, 11/9 W/ CONNECTION SIZE/CFM",
+    "List power ordered below:",
+    "2 – AO 20CFM",
+    "2 – WO 1/2\"",
+    "2 – DO 3/4\"",
+    "1 – GAS 3/4\"",
+    "**Order Received Date** 11/8 PENDING CONNECTION SIZE",
+    "**Order Complete Date** 11/9",
+    "DISC APERALTA"
+  ])}],
+  notes:[] },
+
+{ id:"fill-drain", group:3, title:"Plumbing — Fill & Drain", codes:["705011"], badge:"F&D",
+  sub:"No floor plan required — provide fill & drain schedule",
+  intro:"Can sometimes be included with PLU outlets. No floor plan required. Provide schedule for the fill & the drain. Labor type abbreviation: F&D.",
+  clips:[{label:"Type it in the clip like this", lines:clipLines([
+    "PLUMBING LABOR",
+    "List power ordered below:",
+    "2 – F&D 1-199 GAL <Schedule>",
+    "**Order Received Date** 11/8",
+    "**Order Complete Date** 11/8",
+    "DISC APERALTA"
+  ])}],
+  notes:[] },
+
+{ id:"bottled-gas", group:3, title:"Bottled Gas Labor Only", codes:["705011"], badge:"BG",
+  sub:"Prior authorization required — no floor plan required",
+  intro:"Prior authorization required. No floor plan required. Labor type abbreviation: BG.",
+  clips:[{label:"Type it in the clip like this", lines:[
+    "BOTTLED GAS LABOR ONLY",
+    "List of bottled gas order below:",
+    "2 – Helium 286 C.F.",
+    "**Order Received Date** 11/9",
+    "**Order Complete Date** 11/9",
+    "DISC APERALTA",
+    "Show site Contact: JILI 262.886.6918",
+    "Booth size: 20 X 25 Island"
+  ]}],
+  notes:[] },
+
+{ id:"equipment-overhead", group:4, title:"Condor / High Lift — Overhead", codes:["705060"], badge:"OH",
+  sub:"DFF Equipment Work Type 705060 — no supervision fee or D/T",
+  intro:"Condor / High Lift: DFF Equipment Work Type: 705060. Chicago (706300) OH Power — DFF: 705066. No supervision fee or D/T required.",
+  clips:[{label:"Type it in the clip like this", lines:clipLines([
+    "FLOOR WORK – OVERHEAD",
+    "Date floor plan was received: 11/6",
+    "List power ordered below:",
+    "2-20",
+    "**Order Received Date** 11/8",
+    "**Order Complete Date** 11/8",
+    "DISC APERALTA"
+  ])}],
+  notes:["Highlift is primarily used for hanging signs (HLIFT)."] },
+
+{ id:"scissor-lift", group:4, title:"Scissor Lift", codes:["705061"], badge:"SLIFT",
+  sub:"DFF 705061 — no supervision fee, D/T required",
+  intro:"Scissor Lift: DFF Equipment Work Type: 705061. Plumbing service DFF 705011. No supervision fee, but D/T required. Labor type abbreviation: SLIFT.",
+  clips:[{label:"Type it in the clip like this", lines:clipLines([
+    "SCISSOR LIFT",
+    "HANG 6 STEM LIGHTS 16' ON TOWER",
+    "**Order Received Date** 11/6 PENDING D/T",
+    "**Order Complete Date** 11/8",
+    "DISC APERALTA"
+  ])}],
+  notes:[] },
+
+{ id:"forklift", group:4, title:"Forklift / Fork with Basket", codes:["705061"], badge:"FORK",
+  sub:"DFF 705061 — no supervision fee, D/T required",
+  intro:"Forklift: DFF Equipment Work Type: 705061. No supervision fee, but D/T required. Fork with Basket: FORKB. Labor type abbreviation: FORK.",
+  clips:[{label:"Type it in the clip like this", lines:clipLines([
+    "FORK LIFT",
+    "RAISE ELECTRICAL HEADER ON TOP OF STRUCTURE",
+    "**Order Received Date** 11/6 PENDING D/T",
+    "**Order Complete Date** 11/8",
+    "DISC APERALTA"
+  ])}],
+  notes:[] },
+
+{ id:"pending-examples", group:5, title:"Pending Examples — FW & BW", codes:["705060","705061"], badge:"PENDING",
+  sub:"Pending payment / MDL / D/T — and when rates change",
+  intro:"Labor type abbreviations are used in the Labor Log (LL) ONLY — not included on the labor ticket.",
+  clips:[
+    {label:"Floor Work — pending payment", lines:[
+      "FLOOR WORK",
+      "Do Not Proceed",
+      "Date floor plan was received: 11/6 no MDL, 11/9 W/MDL",
+      "List power ordered below:",
+      "1-5",
+      "2-10",
+      "1-30 208V/3P",
+      "**Order Received Date** 11/6 Pending Payment",
+      "**Order Complete Date** 11/11",
+      "REG APERALTA",
+      "Show site Contact: JOHN SMITH 702.515.8691"
+    ]},
+    {label:"Floor Work — GES generated, pending MDL", lines:clipLines([
+      "FLOOR WORK – GES GENERATED",
+      "Okay to Proceed",
+      "Date floor plan was received: 11/6/no MDL, 11/9 W/MDL",
+      "List power ordered below:",
+      "1-5",
+      "2-10",
+      "1-30 208V/3P",
+      "**Order Received Date** 11/6 Pending MDL",
+      "**Order Complete Date** 11/9",
+      "DISC APERALTA"
+    ])},
+    {label:"Booth Work — pending", lines:clipLines([
+      "BOOTH WORK – GES GENERATED",
+      "List power ordered below:",
+      "1-5",
+      "2-10",
+      "1-30 208V/3P",
+      "Special Instructions: High Voltage hook up",
+      "**Order Received Date** 11/6 PENDING",
+      "**Order Complete Date** 11/12",
+      "REG APERALTA"
+    ])}
+  ],
+  notes:[
+    "<b>Booth Work labor:</b> if ordered by exhibitor and it's pending D/T, change to regular rates.",
+    "<b>Hook Up labor:</b> if ordered by exhibitor and it's pending D/T, DO NOT change to regular rates.",
+    "Booth Work: ONLY pending reasons are payment and/or D/T."
+  ] },
+
+{ id:"work-tickets", group:5, title:"Work Tickets — KOH / Bay Lights / EOS", codes:["700100"], badge:"KOH",
+  sub:"Floor plan & fee rules for KOH, Bay Lights, EOS",
+  intro:"",
+  clips:[],
+  notes:[
+    "<b>KOH:</b> Floor plan required — no floor plan, change rates. @LVCC: C1, C2 & all of South Halls require LOW INSTALLATION FEE; match document numbers with LOW INSTALLATION FEE. @ACC: must email possibility of LOW INSTALLATION FEE, assessed at SS. ACC North Hall: LOW INSTALLATION FEE is REQUIRED. Ballrooms: KOH not allowed.",
+    "<b>Bay Lights:</b> Floor plan required — no floor plan, change rates. @LVCC: 3+ Bay Lights requires Floor Plan Review Fee (700100); match document numbers. Floor plan review fee is for LVCC ONLY.",
+    "<b>EOS:</b> Floor plan required, unless stated BOB for Inlines/Peninsulas. Date & time required for the connection."
+  ] },
+
+{ id:"showsite-paperclip", group:5, title:"Show Site PaperClip", codes:[], badge:"SS",
+  sub:"Show site order authorization — rates, minimums, signature",
+  intro:"",
+  clips:[{label:"Type it in the clip like this", lines:[
+    "SHOWSITE PAPERCLIP",
+    "BOOTH/FLOOR WORK show site order from: ______ Phone: ______",
+    "Scope of labor: ______",
+    "",
+    "Labor will be calculated at show site rates according to actual hours worked and materials used. The minimum charge for labor is one hour per worker and equipment. Labor thereafter is charged in half hour increments. Please note: Over-Time begins at 4:30 PM. If exhibitor fails to show at the scheduled time, a one hour Not Ready charge per worker and equipment will apply. Dismantle labor is charged at 50% of the installation labor based on show close/move-out date/time. Overtime rates may apply. Please have an authorized representative in the booth supervise the work to be done and sign the work order upon completion.",
+    "",
+    "X Sign here to authorize commencement of labor X ______"
+  ]}],
+  notes:[] }
+];
+
+var PACKAGE_LABOR = [
+  { from:"PKG OUTLET", small:"Package outlet, ground power",
+    to:[{code:"725060", name:"DISTRIBUTION"}] },
+  { from:"PKG OUTLET 208V and up", small:"Package outlet, high voltage",
+    to:[{code:"725060", name:"DISTRIBUTION"}, {code:"725061", name:"HOOK UP"}] },
+  { from:"PKG OUTLET OVERHEAD", small:"Package outlet, overhead power",
+    to:[{code:"725060", name:"DISTRIBUTION"}, {code:"", name:"FW-OVERHEAD"}] },
+  { from:"PKG OUTLET OVERHEAD 208V and up", small:"Package outlet, overhead high voltage",
+    to:[{code:"725061", name:"HOOK UP OVERHEAD"}] }
+];
+
+function clipLineHtml(line){
+  if(!line) return '<div class="clip-line blank"></div>';
+  return '<div class="clip-line">' +
+    esc(line).replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>") + '</div>';
+}
+function clipPlainText(lines){
+  return lines.map(function(l){ return l.replace(/\*\*/g, ""); }).join("\n");
+}
+function paperclipById(id){
+  for(var i=0;i<PAPERCLIPS.length;i++) if(PAPERCLIPS[i].id === id) return PAPERCLIPS[i];
+  return null;
+}
+function clipCodeChips(codes){
+  if(!codes || !codes.length) return "";
+  return '<div class="clip-codes">' + codes.map(function(c){
+    if(findMasterCode(c))
+      return '<button type="button" class="clip-code-chip" data-clipcode="'+esc(c)+'">'+esc(c)+' <span aria-hidden="true">→</span></button>';
+    return '<span class="clip-code-chip">'+esc(c)+'</span>';
+  }).join("") + '</div>';
+}
+function mountClipCodeChips(body){
+  $$("[data-clipcode]", body).forEach(function(btn){
+    btn.addEventListener("click", function(){
+      location.hash = "#/codes/" + encodeURIComponent(btn.getAttribute("data-clipcode"));
+    });
+  });
+}
+function copyClipText(text, btn){
+  function done(ok){
+    var old = btn.getAttribute("data-label");
+    btn.textContent = ok ? "Copied ✓" : "Copy failed — select the text above";
+    setTimeout(function(){ btn.textContent = old; }, 1800);
+  }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ fallback(); });
+  } else fallback();
+  function fallback(){
+    try{
+      var ta = document.createElement("textarea");
+      ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta); done(ok);
+    }catch(e){ done(false); }
+  }
+}
+
+function showPaperclips(){
+  openModal({
+    kicker:"How to type them in the clip", title:"Paperclip Formats", closeHash:"#/", focusSearch:true,
+    bodyHtml:
+      '<div class="modal-search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>' +
+      '<label class="sr-only" for="clipsSearch">Search paperclip formats</label>' +
+      '<input id="clipsSearch" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Search formats — try hook up, Chicago, plumbing" value="'+esc(modalState.clipsQuery || "")+'" /></div>' +
+      '<div id="clipsResults"></div>',
+    onMount:function(body){
+      var input = $("#clipsSearch", body);
+      function rowHtml(f){
+        return '<button type="button" class="proto-row" data-clip="'+esc(f.id)+'">' +
+          '<span class="clip-badge">'+esc(f.badge)+'</span>' +
+          '<span class="pr-main"><span class="pr-title">'+esc(f.title)+'</span>' +
+          '<span class="pr-sub" style="display:block">'+esc(f.sub)+'</span></span>' +
+          '<span class="row-arrow" aria-hidden="true">›</span></button>';
+      }
+      function render(){
+        modalState.clipsQuery = input.value;
+        var q = input.value.trim().toLowerCase();
+        var html = "";
+        if(!q || "package pkg outlet labor type distribution hook up overhead cheat sheet".indexOf(q) >= 0 ||
+           q.split(/\s+/).every(function(w){ return "package pkg outlet labor distribution hook overhead".indexOf(w) >= 0; })){
+          html += '<p class="group-label">Cheat Sheet</p>' +
+            '<button type="button" class="proto-row clip-feature" data-clip="packages">' +
+            '<span class="clip-badge">PKG</span>' +
+            '<span class="pr-main"><span class="pr-title">Package Outlets — Labor Type Cheat Sheet</span>' +
+            '<span class="pr-sub" style="display:block">Which labor type to add for each package outlet — 725060 / 725061</span></span>' +
+            '<span class="row-arrow" aria-hidden="true">›</span></button>';
+        }
+        var shown = 0;
+        PAPERCLIP_GROUPS.forEach(function(g, gi){
+          var rows = PAPERCLIPS.filter(function(f){
+            if(f.group !== gi) return false;
+            if(!q) return true;
+            var hay = (f.title+" "+f.sub+" "+f.badge+" "+f.codes.join(" ")+" "+g).toLowerCase();
+            return q.split(/\s+/).every(function(w){ return hay.indexOf(w) >= 0; });
+          });
+          if(!rows.length) return;
+          shown += rows.length;
+          html += '<p class="group-label">'+esc(g)+'</p>' + rows.map(rowHtml).join("");
+        });
+        if(!shown && !html)
+          html = '<div class="empty-state">No formats match “'+esc(input.value)+'”.<br>Try hook up, Chicago, overhead, or plumbing.</div>';
+        $("#clipsResults", body).innerHTML = html;
+        $$("[data-clip]", body).forEach(function(row){
+          row.addEventListener("click", function(){
+            location.hash = "#/paperclips/" + row.getAttribute("data-clip");
+          });
+        });
+      }
+      input.addEventListener("input", render);
+      render();
+    }
+  });
+}
+
+function showPaperclip(id){
+  var f = paperclipById(id);
+  if(!f){ showPaperclips(); return; }
+  var html = clipCodeChips(f.codes);
+  if(f.intro) html += '<p class="clip-intro">'+esc(f.intro)+'</p>';
+  var hasExample = false;
+  f.clips.forEach(function(clip, ci){
+    html += '<p class="detail-label">'+esc(clip.label)+'</p>' +
+      '<div class="clip-paper" role="group" aria-label="'+esc(f.title)+' clip example">' +
+      clip.lines.map(clipLineHtml).join("") + '</div>' +
+      '<div class="clip-actions">' +
+      '<button type="button" class="clip-copy-btn" data-copy="'+ci+'" data-label="Copy format">Copy format</button>' +
+      '<span class="clip-copy-note">Paste into the Paperclip, then swap in the real order details.</span></div>';
+    if(clip.lines.join(" ").indexOf("JOHN SMITH") >= 0 ||
+       clip.lines.join(" ").indexOf("APERALTA") >= 0) hasExample = true;
+  });
+  if(f.key && f.key.length){
+    html += '<p class="detail-label">What each part means</p><div class="clip-key">' +
+      f.key.map(function(k){
+        return '<div class="clip-key-row"><span class="k-letter">'+esc(k[0])+'</span><span>'+esc(k[1])+'</span></div>';
+      }).join("") + '</div>';
+  }
+  if(f.notes && f.notes.length){
+    html += '<p class="detail-label">Watch for</p><ul class="clip-notes">' +
+      f.notes.map(function(n){ return '<li>'+n+'</li>'; }).join("") + '</ul>';
+  }
+  if(hasExample)
+    html += '<p class="price-note">Example contact, dates, booth size, and username are from the format sheet — replace them with the real order details.</p>';
+  openModal({
+    kicker:PAPERCLIP_GROUPS[f.group], title:f.title,
+    backHash:"#/paperclips", closeHash:"#/",
+    bodyHtml:html,
+    onMount:function(body){
+      mountClipCodeChips(body);
+      $$("[data-copy]", body).forEach(function(btn){
+        btn.addEventListener("click", function(){
+          copyClipText(clipPlainText(f.clips[+btn.getAttribute("data-copy")].lines), btn);
+        });
+      });
+    }
+  });
+}
+
+function showPackageCheat(){
+  var rows = PACKAGE_LABOR.map(function(r){
+    var chips = r.to.map(function(t){
+      var inner = (t.code ? '<span class="lc-code">'+esc(t.code)+'</span>' : '') +
+                  '<span class="lc-name">'+esc(t.name)+'</span>';
+      if(t.code && findMasterCode(t.code))
+        return '<button type="button" class="labor-chip" data-clipcode="'+esc(t.code)+'">'+inner+'</button>';
+      return '<span class="labor-chip plain">'+inner+'</span>';
+    }).join("");
+    return '<div class="pkg-row"><div class="pkg-from">'+esc(r.from)+
+      '<small>'+esc(r.small)+'</small></div>' +
+      '<div class="pkg-arrow" aria-hidden="true">→</div>' +
+      '<div class="pkg-to">'+chips+'</div></div>';
+  }).join("");
+  var protoLinks = [
+    {sec:14, idx:0}, {sec:14, idx:4}, {sec:14, idx:5}, {sec:8, idx:7}
+  ].map(function(l){
+    var sec = secByNum(l.sec), p = sec.protocols[l.idx];
+    return '<button type="button" class="proto-row" data-proto="'+l.sec+':'+l.idx+'">' +
+      '<span class="action-badge '+esc(p.action)+'">'+esc(p.action)+'</span>' +
+      '<span class="pr-main"><span class="pr-title">'+esc(p.name)+'</span>' +
+      '<span class="pr-sub" style="display:block">'+esc(secLabel(sec))+' · '+p.steps.length+' steps</span></span>' +
+      '<span class="row-arrow" aria-hidden="true">›</span></button>';
+  }).join("");
+  openModal({
+    kicker:"Cheat Sheet", title:"Package Outlets — Labor Type",
+    backHash:"#/paperclips", closeHash:"#/",
+    bodyHtml:
+      '<p class="clip-intro">When you add a package outlet, add the labor type below. Tap a labor code to see what it covers.</p>' +
+      '<div class="pkg-rows">'+rows+'</div>' +
+      '<p class="price-note">Overhead 208V and up lists only 725061 Hook Up Overhead on the cheat sheet — typed exactly as written.</p>' +
+      '<p class="detail-label">Adding packages — step-by-steps</p>' + protoLinks,
+    onMount:function(body){
+      mountClipCodeChips(body);
+      $$("[data-proto]", body).forEach(function(row){
+        row.addEventListener("click", function(){
+          var parts = row.getAttribute("data-proto").split(":");
+          location.hash = "#/s/"+parts[0]+"/protocol/"+parts[1];
+        });
+      });
+    }
+  });
+}
 </script>
 <script>
 "use strict";
@@ -1660,6 +2363,19 @@ function buildSearchIndex(){
       hay:(g.term+" "+g.definition).toLowerCase(),
       hash:"#/glossary/"+encodeURIComponent(g.term), sec:g.secs[0], boost:1});
   });
+  searchIndex.push({type:"paperclip", label:"Cheat Sheet",
+    title:"Package Outlets — Labor Type Cheat Sheet",
+    sub:"PKG outlet → 725060 Distribution / 725061 Hook Up, overhead included",
+    hay:"package pkg outlet labor type cheat sheet distribution hook up overhead 725060 725061 fw-overhead adding packages",
+    hash:"#/paperclips/packages", sec:14, boost:5});
+  PAPERCLIPS.forEach(function(f){
+    var clipText = f.clips.map(function(c){ return c.lines.join(" "); }).join(" ");
+    searchIndex.push({type:"paperclip", label:"Paperclip", title:f.title,
+      sub:"Paperclip Formats · "+PAPERCLIP_GROUPS[f.group]+" — "+f.sub,
+      hay:("paperclip format clip "+f.title+" "+f.sub+" "+f.badge+" "+f.codes.join(" ")+" "+
+           PAPERCLIP_GROUPS[f.group]+" "+f.intro+" "+clipText).toLowerCase(),
+      hash:"#/paperclips/"+f.id, sec:8, boost:3});
+  });
 }
 function searchAll(query){
   var q = query.trim().toLowerCase();
@@ -1794,6 +2510,13 @@ function route(){
     if(parts[1]) showGlossaryTerm(parts[1]); else showGlossary();
     return;
   }
+  if(parts[0] === "paperclips"){
+    showHome();
+    if(parts[1] === "packages") showPackageCheat();
+    else if(parts[1]) showPaperclip(parts[1]);
+    else showPaperclips();
+    return;
+  }
   if(parts[0] === "s" && parts[1]){
     var sec = secByNum(parseInt(parts[1],10));
     if(!sec){ showHome(); return; }
@@ -1830,7 +2553,9 @@ document.addEventListener("keydown", function(e){
 /* ---------------- Init ---------------- */
 $("#allCodesCount").textContent = DATA.masterCodes.length;
 $("#glossaryCount").textContent = DATA.glossary.length;
+$("#paperclipsCount").textContent = PAPERCLIPS.length;
 $("#allCodesBtn").addEventListener("click", function(){ location.hash = "#/codes"; });
+$("#paperclipsBtn").addEventListener("click", function(){ location.hash = "#/paperclips"; });
 $("#glossaryBtn").addEventListener("click", function(){ location.hash = "#/glossary"; });
 buildCarousel();
 buildSearchIndex();
