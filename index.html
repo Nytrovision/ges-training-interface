@@ -400,7 +400,7 @@ button.clip-code-chip:hover{border-color:var(--amber);box-shadow:0 0 16px rgba(2
   font-family:var(--mono);font-size:.94rem;line-height:1.75;overflow-wrap:anywhere;user-select:text;
   -webkit-user-select:text}
 .clip-paper .clip-line{white-space:pre-wrap}
-.clip-paper .clip-line.blank{height:.85em}
+.clip-paper .clip-line.blank{height:1.25em}
 .clip-paper b{font-weight:600}
 .clip-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:12px 0 4px}
 .clip-copy-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:999px;min-height:3rem;
@@ -1531,7 +1531,7 @@ var PAPERCLIP_GROUPS = [
   "Equipment",
   "Pending, Rates & Work Tickets"
 ];
-var CONTACT_LINES = ["Show site Contact: JOHN SMITH 702.515.8691", "Booth size: 40 X 40 ISLAND"];
+var CONTACT_LINES = ["", "Show site Contact: JOHN SMITH 702.515.8691", "Booth size: 40 X 40 ISLAND"];
 function clipLines(head, tail){ return head.concat(tail || CONTACT_LINES); }
 
 var PAPERCLIPS = [
@@ -1541,13 +1541,17 @@ var PAPERCLIPS = [
   clips:[{label:"Type it in the clip like this", lines:clipLines([
     "FLOOR WORK - GES GENERATED / OKTP / DNP",
     "Okay to Proceed",
+    "",
     "Date floor plan was received: 11/1 NO ORIENTATION/MDL, revd 11/7 W/ ORIENTATION, revd 11/9 W/MDL",
+    "",
     "List power ordered below:",
     "6-5",
     "2-10 <1@24HR, 1@BOB>",
     "4-20 <2@24HR, 1@BOB>",
+    "",
     "**Order Received Date** 11/1 PENDING MDL",
     "**Order Complete Date** 11/9",
+    "",
     "DISC APERALTA <REG 2-20@24HR>"
   ])}],
   key:[
@@ -1565,13 +1569,17 @@ var PAPERCLIPS = [
   intro:"Notate ALL power. All work can be completed on a STANDARD SHOW BW labor. Labor type abbreviation: BW.",
   clips:[{label:"Type it in the clip like this", lines:clipLines([
     "BOOTH WORK",
+    "",
     "List power ordered below:",
     "1-5",
     "2-10",
     "1-30 208V/3P",
+    "",
     "Special Instructions: Install 2 65\" monitors, Hook up 208V, Balance Power",
+    "",
     "**Order Received Date** 11/9",
     "**Order Complete Date** 11/9",
+    "",
     "DISC APERALTA"
   ])}],
   notes:["Booth Work is billable labor — it is not included in any package."] },
@@ -1581,11 +1589,15 @@ var PAPERCLIPS = [
   intro:"ONLY notate high voltage power. ONLY Hook-Up can be completed in an Electrical+ show. Labor type abbreviation: HU.",
   clips:[{label:"Type it in the clip like this", lines:clipLines([
     "HOOK UP",
+    "",
     "List power ordered below:",
     "1-30 208V/3P",
+    "",
     "Special Instructions: Hook up 208V (ONLY)",
+    "",
     "**Order Received Date** 11/9",
     "**Order Complete Date** 11/9",
+    "",
     "DISC APERALTA"
   ])}],
   notes:["A separate BW will be required for lights, monitors, and/or balance power."] },
@@ -1596,13 +1608,17 @@ var PAPERCLIPS = [
   clips:[{label:"Type it in the clip like this", lines:clipLines([
     "FLOOR WORK (OKTP / DNP)",
     "Ok To Proceed",
+    "",
     "Date floor plan was received: 11/9, revd 11/10",
+    "",
     "List power ordered below:",
     "1-5",
     "2-10",
     "1-30 208V/3P",
+    "",
     "**Order Received Date** 11/9",
     "**Order Complete Date** 11/9",
+    "",
     "DISC APERALTA <1-10 REG>"
   ])}],
   notes:[] },
@@ -1612,11 +1628,15 @@ var PAPERCLIPS = [
   intro:"No supervision fee in Chicago. Labor type abbreviation: HU.",
   clips:[{label:"Type it in the clip like this", lines:clipLines([
     "HOOK UP",
+    "",
     "List power ordered below:",
     "1-30 208V/3P",
+    "",
     "Special Instructions: Hook up 208V / MDL Connection (ONLY)",
+    "",
     "**Order Received Date** 11/9",
     "**Order Complete Date** 11/9",
+    "",
     "DISC APERALTA"
   ])}],
   notes:[] },
@@ -1626,12 +1646,16 @@ var PAPERCLIPS = [
   intro:"Overhead: only notate overhead power. Labor type abbreviation: OH.",
   clips:[{label:"Type it in the clip like this", lines:clipLines([
     "FLOOR WORK – OVERHEAD",
+    "",
     "Date floor plan was received: 11/9",
+    "",
     "List power ordered below:",
     "3-15 OH",
     "1-100 208V/3P OH",
+    "",
     "**Order Received Date** 11/9",
     "**Order Complete Date** 11/9",
+    "",
     "DISC APERALTA"
   ])}],
   notes:[] },
@@ -1641,11 +1665,15 @@ var PAPERCLIPS = [
   intro:"Labor type abbreviation: OH-HU.",
   clips:[{label:"Type it in the clip like this", lines:clipLines([
     "HOOK UP – OVERHEAD",
+    "",
     "List power ordered below:",
     "1-100 208V/3P OH",
+    "",
     "Special Instructions: Hook up 208V",
+    "",
     "**Order Received Date** 11/9",
     "**Order Complete Date** 11/9",
+    "",
     "DISC APERALTA"
   ])}],
   notes:[] },
@@ -1655,14 +1683,19 @@ var PAPERCLIPS = [
   intro:"An MDL ticket will be created for FW orders that do not have a BW or HU (E+) ticket. Use item code 705068 — New Price: $0.00. This is similar to BW tickets (balance power).",
   clips:[{label:"Type it in the clip like this", lines:[
     "MDL LABOR CONNECTION",
+    "",
     "List power ordered below:",
     "3-20",
     "3-10",
     "3-5",
+    "",
     "Special Instructions?",
+    "",
     "**Order Received Date** 11/8 Pending Date/Time",
     "**Order Complete Date** 11/9",
+    "",
     "DISC APERALTA",
+    "",
     "Show site Contact: JOHN SMITH 702.515.8691",
     "Booth Size: 40 X 40 ISLAND"
   ]}],
@@ -1678,11 +1711,15 @@ var PAPERCLIPS = [
   intro:"",
   clips:[{label:"Type it in the clip like this", lines:clipLines([
     "BOOTH WORK – GES GENERATED",
+    "",
     "List power ordered below:",
     "1-20",
+    "",
     "Special Instruction: INSTALL POWER FOR HANGING SIGN",
+    "",
     "**Order Received Date** 11/6",
     "**Order Complete Date** 11/6",
+    "",
     "DISC APERALTA"
   ])}],
   notes:[] },
@@ -1694,9 +1731,12 @@ var PAPERCLIPS = [
     "List power ordered below:",
     "1-200 208V/3P",
     "1-60 208V/3P",
+    "",
     "Special Instruction: INSTALL POWER FOR TRUSS / LIGHTS / HS",
+    "",
     "**Order Received Date** 11/6",
     "**Order Complete Date** 11/6",
+    "",
     "DISC APERALTA"
   ])}],
   notes:[] },
@@ -1707,35 +1747,47 @@ var PAPERCLIPS = [
   clips:[
     {label:"Video wall", lines:clipLines([
       "BOOTH WORK – COMPOSITE CREW IBEW / (*LOCAL*)",
+      "",
       "List power ordered below:",
       "1-5",
       "3-20",
       "1-30 208V/3P",
+      "",
       "Special Instructions: WIRE VIDEO WALL",
+      "",
       "**Order Received Date** 11/6",
       "**Order Complete Date** 11/6",
+      "",
       "DISC APERALTA"
     ])},
     {label:"Programmable lights on truss", lines:clipLines([
       "BOOTH WORK – COMPOSITE CREW IBEW / (*LOCAL*)",
+      "",
       "List power ordered below:",
       "1-5",
       "3-20",
       "1-30 208V/3P",
+      "",
       "Special Instructions: INSTALL PROGRAMMABLE LIGHTS ON TRUSS",
+      "",
       "**Order Received Date** 11/6",
       "**Order Complete Date** 11/6",
+      "",
       "DISC APERALTA"
     ])},
     {label:"Static lights on truss", lines:clipLines([
       "BOOTH WORK – IBEW",
+      "",
       "List power ordered below:",
       "1-5",
       "3-20",
       "1-30 208V/3P",
+      "",
       "Special Instructions: INSTALL STATIC LIGHTS ON TRUSS",
+      "",
       "**Order Received Date** 11/6",
       "**Order Complete Date** 11/6",
+      "",
       "DISC APERALTA"
     ])}
   ],
@@ -1750,13 +1802,18 @@ var PAPERCLIPS = [
   clips:[{label:"Type it in the clip like this", lines:[
     "FLOOR WORK",
     "Do Not Proceed",
+    "",
     "Date floor plan was received: 11/12",
+    "",
     "List power ordered below:",
     "3-5",
     "1-10",
+    "",
     "**Order Received Date** 11/8",
     "**Order Complete Date** 11/8",
+    "",
     "DISC <DNP> APERALTA",
+    "",
     "Show site Contact: JOHN SMITH 702.515.8691",
     "Booth size: 10 X 30 INLINE"
   ]}],
@@ -1769,13 +1826,18 @@ var PAPERCLIPS = [
     {label:"800 sq ft — 8-5 COMP, converted 6-5 to 1-20 & 1-10", lines:[
       "FLOOR WORK",
       "Do Not Proceed",
+      "",
       "Date floor plan was received: 11/6",
+      "",
       "List power ordered below:",
       "8-5 COMP <1-20, 1-10>",
       "4-EOS",
+      "",
       "**Order Received Date** 11/6",
       "**Order Complete Date** 11/6",
+      "",
       "DISC APERALTA",
+      "",
       "Booth size: 20 X 40 ISLAND"
     ]},
     {label:"1000 sq ft — 10-5 COMP, converted 8-5 to 1-20 & 2-10, additional power ordered", lines:[
@@ -1784,23 +1846,28 @@ var PAPERCLIPS = [
       "4-5",
       "2-10",
       "4-EOS",
+      "",
       "Booth size: 50 X 50 ISLAND"
     ]},
     {label:"400 sq ft — not utilizing comp, only distributing additional power", lines:[
       "List power ordered below:",
       "4-5 COMP <MDL or BOB>",
       "4-EOS",
+      "",
       "Booth size: 20 X 20 ISLAND"
     ]},
     {label:"Comp with 24hr power requested", lines:[
       "List power ordered below:",
       "10-5 COMP <5, 1-20@24HR>",
+      "",
       "DISC APERALTA <1-20@24HR 50% DISC>",
+      "",
       "Booth size: 20 X 50 ISLAND"
     ]},
     {label:"14-5 COMP — floor plan shows ONLY 6-20", lines:[
       "List power ordered below:",
       "14-5 COMP <3-20, 1-10>",
+      "",
       "Booth size: 20 X 70 ISLAND"
     ]}
   ],
@@ -1811,14 +1878,18 @@ var PAPERCLIPS = [
   intro:"List all outlets with connection and/or CFMs. Requires floor plan. Islands: regardless of location. Inline/Peninsula: unless stated BOB. Labor type abbreviation: PLU.",
   clips:[{label:"Type it in the clip like this", lines:clipLines([
     "PLUMBING LABOR – INSTALLATION & DISMANTLE",
+    "",
     "Date floor plan was received: 11/8, 11/9 W/ CONNECTION SIZE/CFM",
+    "",
     "List power ordered below:",
     "2 – AO 20CFM",
     "2 – WO 1/2\"",
     "2 – DO 3/4\"",
     "1 – GAS 3/4\"",
+    "",
     "**Order Received Date** 11/8 PENDING CONNECTION SIZE",
     "**Order Complete Date** 11/9",
+    "",
     "DISC APERALTA"
   ])}],
   notes:[] },
@@ -1828,10 +1899,13 @@ var PAPERCLIPS = [
   intro:"Can sometimes be included with PLU outlets. No floor plan required. Provide schedule for the fill & the drain. Labor type abbreviation: F&D.",
   clips:[{label:"Type it in the clip like this", lines:clipLines([
     "PLUMBING LABOR",
+    "",
     "List power ordered below:",
     "2 – F&D 1-199 GAL <Schedule>",
+    "",
     "**Order Received Date** 11/8",
     "**Order Complete Date** 11/8",
+    "",
     "DISC APERALTA"
   ])}],
   notes:[] },
@@ -1841,11 +1915,15 @@ var PAPERCLIPS = [
   intro:"Prior authorization required. No floor plan required. Labor type abbreviation: BG.",
   clips:[{label:"Type it in the clip like this", lines:[
     "BOTTLED GAS LABOR ONLY",
+    "",
     "List of bottled gas order below:",
     "2 – Helium 286 C.F.",
+    "",
     "**Order Received Date** 11/9",
     "**Order Complete Date** 11/9",
+    "",
     "DISC APERALTA",
+    "",
     "Show site Contact: JILI 262.886.6918",
     "Booth size: 20 X 25 Island"
   ]}],
@@ -1856,11 +1934,15 @@ var PAPERCLIPS = [
   intro:"Condor / High Lift: DFF Equipment Work Type: 705060. Chicago (706300) OH Power — DFF: 705066. No supervision fee or D/T required.",
   clips:[{label:"Type it in the clip like this", lines:clipLines([
     "FLOOR WORK – OVERHEAD",
+    "",
     "Date floor plan was received: 11/6",
+    "",
     "List power ordered below:",
     "2-20",
+    "",
     "**Order Received Date** 11/8",
     "**Order Complete Date** 11/8",
+    "",
     "DISC APERALTA"
   ])}],
   notes:["Highlift is primarily used for hanging signs (HLIFT)."] },
@@ -1870,9 +1952,12 @@ var PAPERCLIPS = [
   intro:"Scissor Lift: DFF Equipment Work Type: 705061. Plumbing service DFF 705011. No supervision fee, but D/T required. Labor type abbreviation: SLIFT.",
   clips:[{label:"Type it in the clip like this", lines:clipLines([
     "SCISSOR LIFT",
+    "",
     "HANG 6 STEM LIGHTS 16' ON TOWER",
+    "",
     "**Order Received Date** 11/6 PENDING D/T",
     "**Order Complete Date** 11/8",
+    "",
     "DISC APERALTA"
   ])}],
   notes:[] },
@@ -1882,9 +1967,12 @@ var PAPERCLIPS = [
   intro:"Forklift: DFF Equipment Work Type: 705061. No supervision fee, but D/T required. Fork with Basket: FORKB. Labor type abbreviation: FORK.",
   clips:[{label:"Type it in the clip like this", lines:clipLines([
     "FORK LIFT",
+    "",
     "RAISE ELECTRICAL HEADER ON TOP OF STRUCTURE",
+    "",
     "**Order Received Date** 11/6 PENDING D/T",
     "**Order Complete Date** 11/8",
+    "",
     "DISC APERALTA"
   ])}],
   notes:[] },
@@ -1896,37 +1984,50 @@ var PAPERCLIPS = [
     {label:"Floor Work — pending payment", lines:[
       "FLOOR WORK",
       "Do Not Proceed",
+      "",
       "Date floor plan was received: 11/6 no MDL, 11/9 W/MDL",
+      "",
       "List power ordered below:",
       "1-5",
       "2-10",
       "1-30 208V/3P",
+      "",
       "**Order Received Date** 11/6 Pending Payment",
       "**Order Complete Date** 11/11",
+      "",
       "REG APERALTA",
+      "",
       "Show site Contact: JOHN SMITH 702.515.8691"
     ]},
     {label:"Floor Work — GES generated, pending MDL", lines:clipLines([
       "FLOOR WORK – GES GENERATED",
       "Okay to Proceed",
+      "",
       "Date floor plan was received: 11/6/no MDL, 11/9 W/MDL",
+      "",
       "List power ordered below:",
       "1-5",
       "2-10",
       "1-30 208V/3P",
+      "",
       "**Order Received Date** 11/6 Pending MDL",
       "**Order Complete Date** 11/9",
+      "",
       "DISC APERALTA"
     ])},
     {label:"Booth Work — pending", lines:clipLines([
       "BOOTH WORK – GES GENERATED",
+      "",
       "List power ordered below:",
       "1-5",
       "2-10",
       "1-30 208V/3P",
+      "",
       "Special Instructions: High Voltage hook up",
+      "",
       "**Order Received Date** 11/6 PENDING",
       "**Order Complete Date** 11/12",
+      "",
       "REG APERALTA"
     ])}
   ],
@@ -1951,6 +2052,7 @@ var PAPERCLIPS = [
   intro:"",
   clips:[{label:"Type it in the clip like this", lines:[
     "SHOWSITE PAPERCLIP",
+    "",
     "BOOTH/FLOOR WORK show site order from: ______ Phone: ______",
     "Scope of labor: ______",
     "",
@@ -2088,7 +2190,7 @@ function showPaperclip(id){
       clip.lines.map(clipLineHtml).join("") + '</div>' +
       '<div class="clip-actions">' +
       '<button type="button" class="clip-copy-btn" data-copy="'+ci+'" data-label="Copy format">Copy format</button>' +
-      '<span class="clip-copy-note">Paste into the Paperclip, then swap in the real order details.</span></div>';
+      '<span class="clip-copy-note">Paste into the Paperclip, keeping the blank line between each section, then swap in the real order details.</span></div>';
     if(clip.lines.join(" ").indexOf("JOHN SMITH") >= 0 ||
        clip.lines.join(" ").indexOf("APERALTA") >= 0) hasExample = true;
   });
