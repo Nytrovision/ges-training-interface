@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark" />
 <link rel="icon" href="data:," />
-<title>GES Training Interface</title>
+<title>Training Interface</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -56,8 +56,15 @@ input{font-family:inherit}
 #splash .splash-enter:hover{box-shadow:0 16px 40px rgba(16,22,31,.36),0 0 0 3px rgba(63,227,255,.45)}
 #splash.stage-text .splash-unofficial{opacity:1;transform:none}
 #splash.stage-enter .splash-enter{opacity:1;transform:none;pointer-events:auto}
+#splash .splash-disclaimer{position:absolute;left:0;right:0;margin:0 auto;
+  bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  width:min(640px,calc(100% - 44px));padding-top:16px;border-top:1px solid rgba(90,101,114,.28);
+  color:#4d5866;font-size:.82rem;line-height:1.6;text-align:center;
+  opacity:0;transform:translateY(6px);transition:opacity .7s ease,transform .7s ease}
+#splash .splash-disclaimer strong{color:#39434f;font-weight:600}
+#splash.stage-text .splash-disclaimer{opacity:1;transform:none}
 #splash.leaving{background:#000}
-#splash.leaving .splash-unofficial,#splash.leaving .splash-enter{opacity:0;transform:translateY(-6px)}
+#splash.leaving .splash-unofficial,#splash.leaving .splash-enter,#splash.leaving .splash-disclaimer{opacity:0;transform:translateY(-6px)}
 #splash.gone{display:none}
 
 /* ---------- Access code ---------- */
@@ -489,6 +496,7 @@ button.labor-chip:hover{border-color:var(--amber);box-shadow:0 0 16px rgba(255,1
 <div id="splash" role="dialog" aria-label="Welcome">
   <p class="splash-unofficial">training interface</p>
   <button id="splashEnter" class="splash-enter" type="button">ENTER</button>
+  <p class="splash-disclaimer"><strong>Unofficial study aid.</strong> This interface is not affiliated with, endorsed by, or associated with any company or its publications. It was created for personal studying and training purposes only — always confirm procedures against official company materials.</p>
 </div>
 
 <div id="accessModal" class="access-overlay" hidden>
